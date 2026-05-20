@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Galaxy Portfolio Sakila</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    color:white;
+    background: radial-gradient(circle at top, #0f3d2e, #001a14, #000);
+}
+
+/* NAV */
+nav{
+    background: rgba(0, 255, 150, 0.15);
+    backdrop-filter: blur(10px);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 20px;
+    position:sticky;
+    top:0;
+}
+
+nav h1{
+    color:#6fffb0;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    margin:0;
+    padding:0;
+}
+
+nav ul li{
+    margin-left:15px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* SECTION */
+section{
+    padding:50px;
+    text-align:center;
+}
+
+/* HOME */
+.home{
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.home img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:3px solid #00ff99;
+    box-shadow:0 0 25px #00ff99;
+}
+
+h2{
+    color:#6fffb0;
+    font-size:40px;
+}
+
+.quote{
+    font-style:italic;
+    color:#c8ffd8;
+}
+
+/* TABLE */
+table{
+    margin:auto;
+    background:rgba(255,255,255,0.05);
+    border-radius:10px;
+    overflow:hidden;
+}
+
+td{
+    padding:12px 20px;
+    border:1px solid rgba(255,255,255,0.2);
+}
+
+/* SKILL */
+progress{
+    width:60%;
+    height:20px;
+    margin-bottom:15px;
+}
+
+/* CARD */
+.card{
+    background:rgba(255,255,255,0.05);
+    margin:15px auto;
+    width:70%;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 15px #00ff99;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+/* FOOTER */
+footer{
+    background: rgba(0, 255, 150, 0.15);
+    text-align:center;
+    padding:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<h1>💚 Sakila Galaxy</h1>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#biodata">Biodata</a></li>
+<li><a href="#skill">Skill</a></li>
+<li><a href="#portfolio">Portofolio</a></li>
+<li><a href="#kontak">Kontak</a></li>
+</ul>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="home">
+<img src="c:\Users\TEFA 03\Downloads\SAKILA.JPG.jpeg" alt="foto">
+<h2>Sakila Insani</h2>
+<p class="quote">“Shine like a star in the green galaxy 🌌💚”</p>
+</section>
+
+<!-- BIODATA -->
+<section id="biodata">
+<h2>🌿 Biodata</h2>
+
+<table>
+<tr><td>Nama</td><td>Sakila Insani</td></tr>
+<tr><td>Kelas</td><td>X TKJ A</td></tr>
+<tr><td>Jurusan</td><td>TKJ</td></tr>
+<tr><td>Hobi</td><td>Memasak</td></tr>
+<tr><td>Cita-cita</td><td>Menjadi Orang Sukses</td></tr>
+</table>
+</section>
+
+<!-- SKILL -->
+<section id="skill">
+<h2>✨ Skill</h2>
+
+<p>HTML</p>
+<progress value="85" max="100"></progress>
+
+<p>Desain</p>
+<progress value="80" max="100"></progress>
+
+<p>Editing</p>
+<progress value="75" max="100"></progress>
+
+<p>Gaming</p>
+<progress value="90" max="100"></progress>
+
+<p>Public Speaking</p>
+<progress value="70" max="100"></progress>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+<h2>🪐 Portofolio</h2>
+
+<div class="card">
+<h3>Hasil Tugas</h3>
+<p>Website HTML & CSS sederhana</p>
+</div>
+
+<div class="card">
+<h3>Desain</h3>
+<p>Poster digital aesthetic</p>
+</div>
+
+<div class="card">
+<h3>Foto Kegiatan</h3>
+<p>Dokumentasi sekolah & TKJ</p>
+</div>
+
+<div class="card">
+<h3>Project Sekolah</h3>
+<p>Instalasi jaringan komputer</p>
+</div>
+
+<div class="card">
+<h3>Sertifikat</h3>
+<p>Pelatihan komputer & desain</p>
+</div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak">
+<h2>📡 Kontak</h2>
+<p>Email: sakila@example.com</p>
+<p>Instagram: @sakilainsani</p>
+<p>WhatsApp: 08xxxxxxxxxx</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Sakila Insani 💚🌌</p>
+</footer>
+
+</body>
+</html>
